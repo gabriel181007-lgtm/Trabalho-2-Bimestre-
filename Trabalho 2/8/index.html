@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema de Pagamento</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>💰 Sistema de Pagamento de Professores</h1>
+
+    <label>Nível do Professor:</label>
+    <select id="nivel">
+      <option value="1">Nível 1 - R$12,00</option>
+      <option value="2">Nível 2 - R$17,00</option>
+      <option value="3">Nível 3 - R$25,00</option>
+    </select>
+
+    <label>Horas/aula por semana:</label>
+    <input type="number" id="horas" placeholder="Digite...">
+
+    <button onclick="calcular()">Calcular salário</button>
+
+    <h2 id="resultado"></h2>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

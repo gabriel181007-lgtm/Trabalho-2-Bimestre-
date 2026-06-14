@@ -1,0 +1,22 @@
+body {
+ display: flex;
+margin: 0;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background: linear-gradient(45deg,rgb(247, 160, 54), rgb(179, 38, 20));
+
+
+height: 100vh;
+}
+
+h1{
+   font-size: 150px;
+    color: white;
+    top: 20px;
+    margin: 0;
+}
+h3{
+    color: white;
+    text-align: center;
+}

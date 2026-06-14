@@ -1,0 +1,83 @@
+    body {
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: first baseline;
+        margin: 0;
+        text-align: center;
+        background-color: rgb(126, 199, 244);
+    }
+
+    .hero h1 {
+
+        top: 10%;
+        font-size: 100px;
+        color: white;
+        -webkit-text-stroke: 2px #000000;
+    }
+
+
+    button {
+        background-color: rgb(61, 61, 149);
+        color: white;
+        font-family: fantasy;
+        border-radius: 50px;
+        border: 0;
+        padding: 17px 40px;
+        cursor: pointer;
+        box-shadow: rgb(0 0 0 / 5%) 0 0 8px;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        font-size: 15px;
+        transition: all 0.5s ease;
+
+    }
+
+    .lados {
+
+        display: flex;
+        justify-content: center;
+        width: 50px;
+        height: 50px;
+        padding: 5px;
+        text-align: center;
+        gap: 100px;
+        cursor: pointer;
+
+        transition: 0.3s;
+
+    }
+
+    button:hover {
+        background-color: darkblue;
+        letter-spacing: 2px;
+        background-color: hsl(261deg 80% 48%);
+        color: hsl(0, 0%, 100%);
+        box-shadow: rgb(93 24 220) 0px 0px 0px 0px;
+    }
+
+    button:active {
+        letter-spacing: 2px;
+        background-color: hsl(261deg 80% 48%);
+        color: hsl(0, 0%, 100%);
+        box-shadow: rgb(93 24 220) 0px 0px 0px 0px;
+        transform: translateY(5px);
+        transition: 100ms;
+
+    }
+
+    .triangulo {
+        color: rgb(17, 99, 17);
+    }
+
+    .naoTriangulo {
+        color: red;
+
+    }
+
+    img {
+        margin: 0;
+        width: 300px;
+        height: auto;
+    }
